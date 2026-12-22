@@ -1,0 +1,16 @@
+metric,value
+T,100000
+N,300
+sampled_frames,10000
+total_observations,3000000
+valid_observations,2284373
+used_observations,2284373
+mean_neighbors,5.798721333333333
+bins_used,10
+slope,0.894078810148387
+intercept,0.027979010851811648
+linear_r2,0.9837153453477896
+linear_p_naive,1.9356239591952557e-08
+block_sampled_frames,100
+bootstrap,500
+seed,42

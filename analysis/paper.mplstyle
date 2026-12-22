@@ -1,0 +1,33 @@
+# AROB single-column figures (85 x 145 mm)
+figure.figsize: 3.3464566929, 5.7086614173
+font.family: Arial
+font.size: 8
+axes.labelsize: 9
+axes.titlesize: 10
+axes.titleweight: bold
+xtick.labelsize: 8
+ytick.labelsize: 8
+legend.fontsize: 8
+legend.frameon: False
+legend.labelspacing: 0.25
+mathtext.fontset: custom
+mathtext.rm: Arial
+mathtext.it: Arial:italic
+mathtext.bf: Arial:bold
+mathtext.cal: Arial
+mathtext.default: it
+pdf.fonttype: 42
+axes.spines.top: False
+axes.spines.right: False
+axes.linewidth: 0.7
+axes.axisbelow: True
+axes.grid: True
+axes.grid.axis: y
+grid.linewidth: 0.4
+grid.color: E9EDF0
+lines.linewidth: 1.5
+lines.markersize: 3.9
+savefig.dpi: 600
+legend.handlelength: 1.8
+legend.handletextpad: 0.6
+errorbar.capsize: 2

@@ -1,0 +1,11 @@
+/work/
+/data/trajectories/
+PM_trajectory_*.npz
+rec.npz
+observations.npz
+*_single_raw.npz
+__pycache__/
+*.py[cod]
+*.nb[ci]
+.venv/
+.DS_Store
